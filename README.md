@@ -1,31 +1,71 @@
-# Hello World, I'm Anurag Pandey👋 
+# Hi there, I'm Anurag Pandey 👋
 
-## 🚀 Quick Facts
+### Backend Software Engineer | Node.js | Generative AI | Cloud & DevOps
 
-- 🌱 Always eager to learn and explore new technologies
-- 💞️ I’m looking to collaborate on open Source
+I'm a Backend Software Engineer passionate about building reliable, scalable, and performance-oriented applications.
 
-## 💻 Tech Stack
+I enjoy solving real-world business problems through clean architecture, efficient engineering, and thoughtful technical decisions.
 
-- **Languages:** JavaScript, Node.js
-- **Frameworks:** Express.js
-- **Database:** MongoDB, MySQL
+My expertise spans backend engineering, database optimization, asynchronous processing, Generative AI applications, infrastructure management, and end-to-end product development.
 
-## 🌟 Key Interests
+## 🚀 About Me
 
-- Backend Development
-- API Design and Optimization
-- Software Architecture
+- 💻 Building scalable backend systems and complex business workflows.
+- ⚙️ Passionate about system design, distributed systems, and software architecture.
+- 🤖 Exploring and building AI-powered applications using LLMs, RAG, and vector databases.
+- ☁️ Experienced in infrastructure provisioning and deployment management.
+- 🤝 Passionate about technical ownership and collaborative engineering.
+- 🌱 Continuously learning and exploring new technologies.
+- 💡 Open to meaningful open-source collaborations.
+
+## 🛠️ Tech Stack
+
+### Languages & Backend
+[![Skills](https://skillicons.dev/icons?i=js,nodejs,express,c,cpp)](https://skillicons.dev)
+
+### Databases & Messaging
+[![Skills](https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,kafka,rabbitmq,prisma)](https://skillicons.dev)
+
+### Cloud & DevOps
+[![Skills](https://skillicons.dev/icons?i=aws,docker,nginx,linux)](https://skillicons.dev)
+
+### Testing & Development Tools
+[![Skills](https://skillicons.dev/icons?i=jest,git,github,postman)](https://skillicons.dev)
+
+### Generative AI
+- LangChain.js
+- OpenAI APIs
+- Retrieval-Augmented Generation (RAG)
+- Embeddings & Vector Search
+- Pinecone
+- Typesense
+
+### Additional Technologies
+BullMQ • Mongoose • Sequelize • PM2 • WebSockets • SSE • Swagger
+
+## 🏅 Certifications
+
+- ☁️ AWS Certified Cloud Practitioner (CLF-C02)
+- 🤖 AWS Certified AI Practitioner (AIF-C01)
+
+## 🎯 Areas of Interest
+
+- Backend Engineering & System Design
+- Distributed Systems & Microservices
+- Event-Driven Architecture
+- Database Engineering & Performance Optimization
+- Generative AI & Intelligent Applications
+- Cloud Computing & DevOps
+- Software Architecture & Design Patterns
+- Open Source Development
 
 ## 📫 Let's Connect
 
-- 🐦 [Twitter](https://twitter.com/yourusername)
 - 💼 [LinkedIn](https://www.linkedin.com/in/anurag-pandey-86886a198/)
+- 📧 [Email](mailto:anuragpandey8469@gmail.com)
 
-Feel free to explore my repositories and projects. Happy coding! 😊
+---
 
+> Always learning, building, and exploring better ways to solve engineering problems.
 
-<!---
-i-am-anurag/i-am-anurag is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Feel free to explore my repositories. Happy coding! 🚀
